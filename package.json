@@ -1,0 +1,11 @@
+{
+  "name": "student-productivity-ai",
+  "version": "1.0.0",
+  "description": "AI-Powered Student Productivity App",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/smoke.js",
+    "build": "node build.js",
+    "release": "npm test && npm run build"
+  }
+}
